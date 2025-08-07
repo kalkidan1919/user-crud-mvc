@@ -1,0 +1,26 @@
+{
+  "name": "user-crud-mvc",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/kalkidan1919/user-crud-mvc#readme",
+  "bugs": {
+    "url": "https://github.com/kalkidan1919/user-crud-mvc/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kalkidan1919/user-crud-mvc.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
